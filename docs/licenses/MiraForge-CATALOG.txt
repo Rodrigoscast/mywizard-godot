@@ -1,0 +1,35 @@
+Free Pixel Spell Effects: 20 animated effects, each at 32x32 and 64x64, 12 fps
+number, name, element, type, frames, playback
+
+01  Fire Windup             fire       windup      8 frames  plays once
+02  Fireball                fire       projectile  8 frames  loops
+03  Fire Burst              fire       impact     10 frames  plays once
+04  Flame Pillar            fire       aura       12 frames  loops
+05  Flame Pillar Fade-out   fire       fadeout     8 frames  plays once
+06  Ice Windup              ice        windup      8 frames  plays once
+07  Ice Shard               ice        projectile  8 frames  loops
+08  Ice Shatter             ice        impact     10 frames  plays once
+09  Frost Nova              ice        aura       12 frames  loops
+10  Frost Nova Fade-out     ice        fadeout     8 frames  plays once
+11  Lightning Windup        lightning  windup      8 frames  plays once
+12  Spark Orb               lightning  projectile  8 frames  loops
+13  Lightning Strike        lightning  impact     10 frames  plays once
+14  Storm Ring              lightning  aura       12 frames  loops
+15  Storm Ring Fade-out     lightning  fadeout     8 frames  plays once
+16  Arcane Windup           arcane     windup      8 frames  plays once
+17  Arcane Missile          arcane     projectile  8 frames  loops
+18  Void Collapse           arcane     impact     10 frames  plays once
+19  Rune Ring               arcane     aura       12 frames  loops
+20  Rune Ring Fade-out      arcane     fadeout     8 frames  plays once
+
+Projectiles (02, 07, 12, 17) also come as 8-direction sheets: 8 rows in the
+order E, SE, S, SW, W, NW, N, NE, 8 frames each.
+
+Chains: windup ends on the aura's first frame, and the fade-out starts from it,
+so windup -> aura (loop) -> fade-out plays with no pop.
+
+Palettes (darkest to brightest; index 0 is transparent):
+  fire       #3b0f14 #a8231e #e8601c #f7b52c #fff3a8  smoke #3a3340 #655b6b
+  ice        #142a4f #2763a8 #4fa4e8 #9fe0f7 #ffffff
+  lightning  #3a1d5c #7b3fc4 #f2c230 #fff07a #ffffff
+  arcane     #1b0b33 #5a1d8c #b33fe0 #f07dd8 #ffe6fb

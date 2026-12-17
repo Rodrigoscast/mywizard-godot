@@ -1,0 +1,17 @@
+# Arquivos internos do editor Godot
+.godot/
+
+# Versoes compiladas para distribuicao
+/builds/
+/dist/
+
+# Os arquivos originais dos pacotes nao devem ser redistribuidos.
+/source_assets/
+
+# Arquivos temporarios de inspecao
+/.asset_inspection.png
+/.tile_inspection.png
+
+# Artefatos Python
+__pycache__/
+*.pyc

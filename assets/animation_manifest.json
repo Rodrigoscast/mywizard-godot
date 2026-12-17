@@ -1,0 +1,671 @@
+{
+  "format": "godot4-spritesheet-catalog-v1",
+  "actors": {
+    "mage": [
+      {
+        "name": "idle_down",
+        "texture": "res://assets/characters/mage/sheets/mage_idle_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "idle_left",
+        "texture": "res://assets/characters/mage/sheets/mage_idle_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "idle_right",
+        "texture": "res://assets/characters/mage/sheets/mage_idle_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "idle_up",
+        "texture": "res://assets/characters/mage/sheets/mage_idle_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "walk_down",
+        "texture": "res://assets/characters/mage/sheets/mage_walk_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "walk_left",
+        "texture": "res://assets/characters/mage/sheets/mage_walk_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "walk_right",
+        "texture": "res://assets/characters/mage/sheets/mage_walk_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "walk_up",
+        "texture": "res://assets/characters/mage/sheets/mage_walk_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "attack_down",
+        "texture": "res://assets/characters/mage/sheets/mage_attack_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "attack_left",
+        "texture": "res://assets/characters/mage/sheets/mage_attack_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "attack_right",
+        "texture": "res://assets/characters/mage/sheets/mage_attack_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "attack_up",
+        "texture": "res://assets/characters/mage/sheets/mage_attack_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "hurt_down",
+        "texture": "res://assets/characters/mage/sheets/mage_hurt_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 10.0,
+        "loop": false
+      },
+      {
+        "name": "hurt_left",
+        "texture": "res://assets/characters/mage/sheets/mage_hurt_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 10.0,
+        "loop": false
+      },
+      {
+        "name": "hurt_right",
+        "texture": "res://assets/characters/mage/sheets/mage_hurt_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 10.0,
+        "loop": false
+      },
+      {
+        "name": "hurt_up",
+        "texture": "res://assets/characters/mage/sheets/mage_hurt_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 10.0,
+        "loop": false
+      },
+      {
+        "name": "death_down",
+        "texture": "res://assets/characters/mage/sheets/mage_death_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 7.692,
+        "loop": false
+      },
+      {
+        "name": "death_left",
+        "texture": "res://assets/characters/mage/sheets/mage_death_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 7.692,
+        "loop": false
+      },
+      {
+        "name": "death_right",
+        "texture": "res://assets/characters/mage/sheets/mage_death_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 7.692,
+        "loop": false
+      },
+      {
+        "name": "death_up",
+        "texture": "res://assets/characters/mage/sheets/mage_death_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 7.692,
+        "loop": false
+      }
+    ],
+    "slime_green": [
+      {
+        "name": "idle_down",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_idle_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "idle_left",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_idle_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "idle_right",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_idle_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "idle_up",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_idle_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "move_down",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_move_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "move_left",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_move_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "move_right",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_move_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "move_up",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_move_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "attack_down",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_attack_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "attack_left",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_attack_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "attack_right",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_attack_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "attack_up",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_attack_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "hurt_down",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_hurt_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "hurt_left",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_hurt_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "hurt_right",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_hurt_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "hurt_up",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_hurt_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "death_down",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_death_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 8.333,
+        "loop": false
+      },
+      {
+        "name": "death_left",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_death_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 8.333,
+        "loop": false
+      },
+      {
+        "name": "death_right",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_death_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 8.333,
+        "loop": false
+      },
+      {
+        "name": "death_up",
+        "texture": "res://assets/enemies/slime_green/sheets/slime_green_death_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 8.333,
+        "loop": false
+      }
+    ],
+    "goblin": [
+      {
+        "name": "idle_down",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_idle_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "idle_left",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_idle_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "idle_right",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_idle_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "idle_up",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_idle_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 4,
+        "fps": 6.25,
+        "loop": true
+      },
+      {
+        "name": "move_down",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_move_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "move_left",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_move_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "move_right",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_move_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "move_up",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_move_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 6,
+        "fps": 10.0,
+        "loop": true
+      },
+      {
+        "name": "attack_down",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_attack_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "attack_left",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_attack_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "attack_right",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_attack_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "attack_up",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_attack_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "hurt_down",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_hurt_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "hurt_left",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_hurt_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "hurt_right",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_hurt_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "hurt_up",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_hurt_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 3,
+        "fps": 11.111,
+        "loop": false
+      },
+      {
+        "name": "death_down",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_death_down.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 8.333,
+        "loop": false
+      },
+      {
+        "name": "death_left",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_death_left.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 8.333,
+        "loop": false
+      },
+      {
+        "name": "death_right",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_death_right.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 8.333,
+        "loop": false
+      },
+      {
+        "name": "death_up",
+        "texture": "res://assets/enemies/goblin/sheets/goblin_death_up.png",
+        "frame_size": [
+          32,
+          32
+        ],
+        "frames": 5,
+        "fps": 8.333,
+        "loop": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "format": "godot4-spell-sheets-v1",
+  "sheets": [
+    {
+      "effect": "Fire Windup",
+      "element": "fire",
+      "kind": "windup",
+      "texture": "res://assets/spells/fire/fire_windup_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Fireball",
+      "element": "fire",
+      "kind": "projectile",
+      "texture": "res://assets/spells/fire/fireball_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "effect": "Fireball (8 directions)",
+      "element": "fire",
+      "kind": "projectile_8dir",
+      "texture": "res://assets/spells/fire/fireball_32x32_8dir_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 8,
+      "fps": 12,
+      "loop": true,
+      "row_directions": [
+        "E",
+        "SE",
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE"
+      ]
+    },
+    {
+      "effect": "Fire Burst",
+      "element": "fire",
+      "kind": "impact",
+      "texture": "res://assets/spells/fire/fire_burst_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "columns": 10,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Flame Pillar",
+      "element": "fire",
+      "kind": "aura",
+      "texture": "res://assets/spells/fire/flame_pillar_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 12,
+      "columns": 12,
+      "rows": 1,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "effect": "Flame Pillar Fade-out",
+      "element": "fire",
+      "kind": "fadeout",
+      "texture": "res://assets/spells/fire/flame_pillar_fade_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Ice Windup",
+      "element": "ice",
+      "kind": "windup",
+      "texture": "res://assets/spells/ice/ice_windup_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Ice Shard",
+      "element": "ice",
+      "kind": "projectile",
+      "texture": "res://assets/spells/ice/ice_shard_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "effect": "Ice Shard (8 directions)",
+      "element": "ice",
+      "kind": "projectile_8dir",
+      "texture": "res://assets/spells/ice/ice_shard_32x32_8dir_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 8,
+      "fps": 12,
+      "loop": true,
+      "row_directions": [
+        "E",
+        "SE",
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE"
+      ]
+    },
+    {
+      "effect": "Ice Shatter",
+      "element": "ice",
+      "kind": "impact",
+      "texture": "res://assets/spells/ice/ice_shatter_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "columns": 10,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Frost Nova",
+      "element": "ice",
+      "kind": "aura",
+      "texture": "res://assets/spells/ice/frost_nova_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 12,
+      "columns": 12,
+      "rows": 1,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "effect": "Frost Nova Fade-out",
+      "element": "ice",
+      "kind": "fadeout",
+      "texture": "res://assets/spells/ice/frost_nova_fade_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Lightning Windup",
+      "element": "lightning",
+      "kind": "windup",
+      "texture": "res://assets/spells/lightning/lightning_windup_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Spark Orb",
+      "element": "lightning",
+      "kind": "projectile",
+      "texture": "res://assets/spells/lightning/spark_orb_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "effect": "Spark Orb (8 directions)",
+      "element": "lightning",
+      "kind": "projectile_8dir",
+      "texture": "res://assets/spells/lightning/spark_orb_32x32_8dir_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 8,
+      "fps": 12,
+      "loop": true,
+      "row_directions": [
+        "E",
+        "SE",
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE"
+      ]
+    },
+    {
+      "effect": "Lightning Strike",
+      "element": "lightning",
+      "kind": "impact",
+      "texture": "res://assets/spells/lightning/lightning_strike_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "columns": 10,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Storm Ring",
+      "element": "lightning",
+      "kind": "aura",
+      "texture": "res://assets/spells/lightning/storm_ring_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 12,
+      "columns": 12,
+      "rows": 1,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "effect": "Storm Ring Fade-out",
+      "element": "lightning",
+      "kind": "fadeout",
+      "texture": "res://assets/spells/lightning/storm_ring_fade_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Arcane Windup",
+      "element": "arcane",
+      "kind": "windup",
+      "texture": "res://assets/spells/arcane/arcane_windup_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Arcane Missile",
+      "element": "arcane",
+      "kind": "projectile",
+      "texture": "res://assets/spells/arcane/arcane_missile_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "effect": "Arcane Missile (8 directions)",
+      "element": "arcane",
+      "kind": "projectile_8dir",
+      "texture": "res://assets/spells/arcane/arcane_missile_32x32_8dir_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 8,
+      "fps": 12,
+      "loop": true,
+      "row_directions": [
+        "E",
+        "SE",
+        "S",
+        "SW",
+        "W",
+        "NW",
+        "N",
+        "NE"
+      ]
+    },
+    {
+      "effect": "Void Collapse",
+      "element": "arcane",
+      "kind": "impact",
+      "texture": "res://assets/spells/arcane/void_collapse_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "columns": 10,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "effect": "Rune Ring",
+      "element": "arcane",
+      "kind": "aura",
+      "texture": "res://assets/spells/arcane/rune_ring_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 12,
+      "columns": 12,
+      "rows": 1,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "effect": "Rune Ring Fade-out",
+      "element": "arcane",
+      "kind": "fadeout",
+      "texture": "res://assets/spells/arcane/rune_ring_fade_32x32_sheet.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 12,
+      "loop": false
+    }
+  ]
+}
