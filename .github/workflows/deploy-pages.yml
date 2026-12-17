@@ -40,7 +40,8 @@ jobs:
           curl -fsSL "$release/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip" \
             -o "$godot_dir/godot.zip"
           unzip -q "$godot_dir/godot.zip" -d "$godot_dir"
-          chmod +x "$godot_dir/Godot_v${GODOT_VERSION}-stable_linux.x86_64"
+          mv "$godot_dir/Godot_v${GODOT_VERSION}-stable_linux.x86_64" "$godot_dir/godot"
+          chmod +x "$godot_dir/godot"
           echo "$godot_dir" >> "$GITHUB_PATH"
 
           curl -fsSL "$release/Godot_v${GODOT_VERSION}-stable_export_templates.tpz" \
