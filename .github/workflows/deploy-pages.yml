@@ -1,0 +1,74 @@
+name: Build and deploy web game
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+    env:
+      GODOT_VERSION: 4.7.2
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Install Godot and Web export templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          release="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable"
+          godot_dir="$RUNNER_TEMP/godot"
+          templates_dir="$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable"
+          mkdir -p "$godot_dir" "$RUNNER_TEMP/godot-templates" "$templates_dir"
+
+          curl -fsSL "$release/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip" \
+            -o "$godot_dir/godot.zip"
+          unzip -q "$godot_dir/godot.zip" -d "$godot_dir"
+          chmod +x "$godot_dir/Godot_v${GODOT_VERSION}-stable_linux.x86_64"
+          echo "$godot_dir" >> "$GITHUB_PATH"
+
+          curl -fsSL "$release/Godot_v${GODOT_VERSION}-stable_export_templates.tpz" \
+            -o "$godot_dir/export_templates.tpz"
+          unzip -q "$godot_dir/export_templates.tpz" -d "$RUNNER_TEMP/godot-templates"
+          cp -R "$RUNNER_TEMP/godot-templates/templates/." "$templates_dir/"
+
+      - name: Import project resources
+        run: godot --headless --editor --path . --import --quit
+
+      - name: Export Web build
+        run: godot --headless --path . --export-release "Web" dist_web/index.html
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist_web
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

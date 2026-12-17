@@ -4,6 +4,7 @@
 # Versoes compiladas para distribuicao
 /builds/
 /dist/
+/dist_web/
 
 # Os arquivos originais dos pacotes nao devem ser redistribuidos.
 /source_assets/

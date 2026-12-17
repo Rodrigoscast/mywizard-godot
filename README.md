@@ -14,6 +14,8 @@ top-down feito com **Godot 4**.
   <img alt="Plataforma" src="https://img.shields.io/badge/Plataforma-Windows%20%7C%20Godot-22C55E">
 </p>
 
+[▶ Jogar MyWizard no navegador](https://rodrigoscast.github.io/mywizard-godot/)
+
 [Visão geral](#-sobre-o-jogo) · [Como jogar](#-como-jogar) ·
 [Executar](#-como-executar) · [Tecnologias](#-tecnologias-e-projeto) ·
 [Créditos](#-créditos-e-licenças)
@@ -89,6 +91,14 @@ e 10**. Ao vencer, moedas são concedidas uma única vez por fase, e o progresso
 é salvo para que você possa continuar depois. Baús oferecem poções de vida ou
 mana, e os itens não usados permanecem no inventário entre as fases.
 
+## 🕹️ Jogue no navegador
+
+**[▶ Abrir MyWizard no GitHub Pages](https://rodrigoscast.github.io/mywizard-godot/)**
+
+O jogo roda no navegador com WebAssembly e WebGL 2. A primeira abertura baixa
+os arquivos do jogo, então pode levar alguns instantes; use um navegador
+atualizado e os controles de teclado e mouse descritos acima.
+
 ## 🚀 Como executar
 
 1. Instale o **Godot 4**. O projeto foi configurado e validado com Godot 4.7.
@@ -133,6 +143,10 @@ Documentação relacionada:
 - [Design da campanha](docs/CAMPAIGN_DESIGN.md)
 - [Catálogo visual de assets](docs/ASSET_CATALOG.md)
 - [Plano de gameplay](docs/GAMEPLAY_PLAN.md)
+
+A cada atualização enviada para `main`, o GitHub Actions exporta a versão Web e
+publica o build no GitHub Pages. Os arquivos gerados em `dist_web/` são
+temporários e ficam fora do controle de versão.
 
 ## 🎨 Créditos e licenças
 
