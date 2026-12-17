@@ -53,7 +53,9 @@ jobs:
         run: godot --headless --editor --path . --import --quit
 
       - name: Export Web build
-        run: godot --headless --path . --export-release "Web" dist_web/index.html
+        run: |
+          mkdir -p dist_web
+          godot --headless --path . --export-release "Web" dist_web/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
