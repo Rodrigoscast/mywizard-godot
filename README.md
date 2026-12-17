@@ -147,6 +147,10 @@ de reutilizá-los fora dele. A autorização para incluir publicamente os efeito
 selecionados de `RPG_Essentials_Free.zip` foi confirmada pelo responsável pelo
 projeto; o pacote original não é redistribuído.
 
+**Código do projeto:** este repositório não declara uma licença de software.
+Sua publicação pública não concede, por si só, permissão para reutilizar ou
+redistribuir o código.
+
 ---
 
 <div align="center">
